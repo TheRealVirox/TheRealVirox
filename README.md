@@ -1,7 +1,3 @@
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=speech&height=178&section=header&reversal=false&text=TheRealVirox&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=35&stroke=-&strokeWidth=0&animation=scaleIn&desc=Full-Stack%20Developer&descSize=15&descAlign=50&descAlignY=60&textBg=false&color=4f0000"  />
-</div>
-
 ###
 
 <h3 data-importer="text" align="left">👨‍💻 About Me</h3>
